@@ -19,8 +19,10 @@ Use Node.js 22.12 or newer and Python 3. From the repository root, install Wrang
 ```sh
 npm ci
 npm test
-npx wrangler login
+npm run login
 npm run deploy
 ```
+
+The login command uses Cloudflare's device authorization flow. Select **Socat** when approving access.
 
 The deploy command uploads the committed `website/` tree at `HEAD`.
