@@ -10,4 +10,17 @@ python3 scripts/preview.py
 
 Open [the live preview](http://127.0.0.1:8765/website/). The browser reloads when files under `website/` change.
 
-To publish, select **GitHub Actions** under **Settings → Pages → Build and deployment**, then run **Deploy website to GitHub Pages** from the Actions tab. Later changes to `website/` on `main` deploy automatically.
+Changes to `website/` on `main` publish automatically to GitHub Pages.
+
+## Deploy to hermeticbuild.com
+
+Use Node.js 22.12 or newer and Python 3. From the repository root, install Wrangler, run a dry run, and sign in to Cloudflare. `wrangler.jsonc` selects the **Socat** account and the existing `hermeticbuild` Worker serving `hermeticbuild.com`.
+
+```sh
+npm ci
+npm test
+npx wrangler login
+npm run deploy
+```
+
+The deploy command uploads the committed `website/` tree at `HEAD`.

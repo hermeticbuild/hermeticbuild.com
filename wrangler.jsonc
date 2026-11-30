@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "hermeticbuild",
+  "account_id": "93bc35ba87cb92f7532d4ecb64929154",
+  "compatibility_date": "2026-11-12",
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "hermeticbuild.com",
+      "custom_domain": true
+    }
+  ]
+}

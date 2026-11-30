@@ -1,0 +1,14 @@
+{
+  "name": "hermeticbuild.com",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "python3 scripts/deploy_cloudflare.py --dry-run",
+    "deploy": "python3 scripts/deploy_cloudflare.py"
+  },
+  "devDependencies": {
+    "wrangler": "4.160.1"
+  }
+}
