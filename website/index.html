@@ -108,6 +108,8 @@
     .adopters-list a:hover { text-decoration: underline; }
     .adopters-list a:focus-visible { outline-offset: -1px; }
     .adopters-list img { display: block; width: auto; height: 20px; filter: url(#adopter-ink); }
+    .adopters-list-secondary { display: none; }
+    .sponsors-list { justify-content: flex-start; gap: 32px; }
     footer { margin-top: 40px; color: #52604a; }
     ::selection { background: #293226; color: #eff1e5; }
     @media (width <= 600px) {
@@ -176,19 +178,22 @@
       <ul class="adopters-list" role="list" aria-labelledby="adopters-title">
         <li><a href="https://github.com/bazelbuild/bazel"><img src="adopters/bazel.svg" width="24" height="24" alt="">Bazel</a></li>
         <li><a href="https://github.com/google/gvisor"><img src="adopters/google.svg" width="24" height="24" alt="">Google</a></li>
-        <li><a href="https://github.com/JetBrains/intellij-community"><img src="adopters/jetbrains.svg" width="24" height="24" alt="">JetBrains</a></li>
         <li><a href="https://github.com/llvm/llvm-project"><img src="adopters/llvm.svg" width="24" height="24" alt="">LLVM</a></li>
         <li><a href="https://github.com/openai/codex"><img src="adopters/openai.svg" width="24" height="24" alt="">OpenAI</a></li>
-        <li><a href="https://www.perplexity.ai/"><img src="adopters/perplexity.svg" width="24" height="24" alt="">Perplexity</a></li>
+        <li><a href="https://github.com/JetBrains/intellij-community"><img src="adopters/jetbrains.svg" width="24" height="24" alt="">JetBrains</a></li>
+        <li><a href="https://github.com/perplexityai"><img src="adopters/perplexity.svg" width="24" height="24" alt="">Perplexity</a></li>
         <li><a href="https://soundcloud.com/"><img src="adopters/soundcloud.svg" width="24" height="11" alt="">SoundCloud</a></li>
-        <li><a href="https://github.com/Tinder/bazel-diff"><img src="adopters/tinder.svg" width="24" height="24" alt="">Tinder</a></li>
+        <li><a href="https://github.com/DataDog/datadog-agent"><img src="adopters/datadog.svg" width="229" height="229" alt="">Datadog</a></li>
         <li><a href="https://zml.ai/"><img src="adopters/zml.svg" width="702" height="679" alt="">ZML</a></li>
+      </ul>
+      <ul class="adopters-list adopters-list-secondary" role="list" aria-labelledby="adopters-title">
+        <li><a href="https://github.com/Tinder/bazel-diff"><img src="adopters/tinder.svg" width="24" height="24" alt="">Tinder</a></li>
       </ul>
     </div>
 
     <section aria-labelledby="projects">
       <h2 id="projects"><span aria-hidden="true">## </span>OPEN SOURCE</h2>
-      <p>The Hermetic Build Foundation hosts open source projects, each led by its maintainers and released under its own license.</p>
+      <p>The <strong><a href="https://hermeticbuild.org/">Hermetic Build Foundation</a></strong> hosts open source projects, each led by its maintainers and released under its own license.</p>
       <ul class="project-list" role="list">
         <li>
           <span class="project-marker" aria-hidden="true">*</span>
@@ -196,15 +201,15 @@
         </li>
         <li>
           <span class="project-marker" aria-hidden="true">*</span>
-          <span class="project-line"><a href="https://github.com/hermeticbuild/rules_rs">rules_rs</a> — Hermetic Rust builds with Cargo integration.</span>
+          <span class="project-line"><a href="https://github.com/hermeticbuild/rules_rs">rules_rs</a> — Faster Rust builds with Cargo integration.</span>
         </li>
         <li>
           <span class="project-marker" aria-hidden="true">*</span>
-          <span class="project-line"><a href="https://github.com/hermeticbuild/linux.bzl">linux.bzl</a> — Build and customize Linux kernels from source.</span>
+          <span class="project-line"><a href="https://github.com/hermeticbuild/linux.bzl">linux.bzl</a> — Faster Kernel builds for any Kconfig.</span>
         </li>
         <li>
           <span class="project-marker" aria-hidden="true">*</span>
-          <span class="project-line"><a href="https://github.com/hermeticbuild/actiond">actiond</a> — A local remote-execution worker and cache.</span>
+          <span class="project-line"><a href="https://github.com/hermeticbuild/actiond">actiond</a> — A fully hermetic local remote-exec worker.</span>
         </li>
       </ul>
       <p>Explore more projects from <a href="https://github.com/orgs/hermeticbuild/people">Hermetic Build contributors</a> on <a href="https://github.com/hermeticbuild">GitHub</a>.</p>
@@ -219,8 +224,15 @@
         </li>
         <li>
           <span class="project-marker" aria-hidden="true">*</span>
-          <span class="project-line"><span class="project-name">Build Registry</span> — Hermetic build rules for thousands of common OSS dependencies.</span>
+          <span class="project-line"><span class="project-name">Build Registry</span> — Hermetic build definitions for OSS dependencies.</span>
         </li>
+      </ul>
+    </section>
+    <section aria-labelledby="sponsors">
+      <h2 id="sponsors"><span aria-hidden="true">## </span>SPONSORS</h2>
+      <ul class="adopters-list sponsors-list" role="list">
+        <li><a href="https://www.buildbuddy.io/"><img src="sponsors/buildbuddy.svg" width="189" height="153" alt="">BuildBuddy</a></li>
+        <li><a href="https://www.langdock.com/"><img src="sponsors/langdock.svg" width="11" height="16" alt="">Langdock</a></li>
       </ul>
     </section>
   </main>
